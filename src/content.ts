@@ -55,6 +55,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: 'BiKA: multiply-free neural networks for hardware',
+    context: 'Contributor, BiKA (ISQED 2026, Liu, Ullah and Kumar)',
+    summary:
+      'Working on BiKA, a Kolmogorov-Arnold-Network-inspired network that replaces multiplications with learnable thresholds, so it runs on comparators and accumulators on FPGA and edge devices. Built on its CUDA training library for PyTorch.',
+    tags: ['PyTorch', 'CUDA', 'FPGA', 'Edge AI'],
+    repo: 'Spring317/BiKA',
+  },
+  {
     title: 'Rice fertilizer status from hyperspectral images',
     context: 'USTH ICT Lab',
     dates: '04/2024 to 07/2024',
@@ -103,32 +111,27 @@ export const projects: Project[] = [
     tags: ['C++', 'Socket'],
     repo: 'Spring317/ds2024/tree/main/midterm',
   },
-  {
-    title: 'AI chatbot',
-    context: 'Placeholder',
-    summary:
-      'An intelligent chatbot with natural language processing capabilities for customer service automation.',
-    tags: ['Python', 'TensorFlow', 'NLP'],
-    repo: 'yourusername/ai-chatbot',
-  },
 ];
+//   {
+//     title: 'AI chatbot',
+//     context: 'Placeholder',
+//     summary:
+//       'An intelligent chatbot with natural language processing capabilities for customer service automation.',
+//     tags: ['Python', 'TensorFlow', 'NLP'],
+//     repo: 'yourusername/ai-chatbot',
+//   },
+// ];
 
 export const hobbies = [
   'Photography',
-  'Hiking',
-  'Reading',
-  'Digital art',
   'Gaming',
-  'Travel',
-  'Cooking',
-  'Fitness',
 ];
 
 // shortcut: placeholders the owner asked to keep, replace with real details before sharing widely
 export const contact = {
-  email: 'your.email@example.com',
-  phone: '+1 (555) 123-4567',
-  location: 'City, Country',
+  email: 'daoxuanquyhp@gmail.com',
+  phone: '+84 877 135 206',
+  location: 'Hanoi, Vietnam',
   links: [
     {label: 'GitHub', handle: 'Spring317', href: 'https://github.com/Spring317'},
     {label: 'LinkedIn', handle: 'yourusername', href: 'https://linkedin.com/in/yourusername'},

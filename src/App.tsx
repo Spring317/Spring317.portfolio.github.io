@@ -31,7 +31,7 @@ function Hero() {
             Deep learning that fits on small hardware
           </Heading>
           <Text type="large" color="secondary" as="p" textWrap="pretty">
-            Final-year master's student at USTH, working on speech, vision and hyperspectral images.
+            MSc in Data Science at USTH, working on speech, vision and hyperspectral images.
           </Text>
         </VStack>
         <HStack gap={3} wrap="wrap">
